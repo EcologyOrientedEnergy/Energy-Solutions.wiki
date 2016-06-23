@@ -5,7 +5,8 @@ With increasing demand being forecast for the coming decades for both the develo
 The price of solar panels has plummeted over recent years as availability has risen coupled with a small but steady rise in efficiency. This has made it the 'go to' solution for alternative energy generation.
 It is a great solution for many situations, but there are many others available and even more being developed.  
 
-
+The aim of this wiki is to become a place where the 
+https://raw.githubusercontent.com/VitorHugoAguiar/ProBot/master/IMG_4484.png
 
 We'd like to take a different approach to the issues of energy generation. Using an open source wiki platform allows individuals and communities to tackle problems with creating their own solutions by reaching out to a wider audience. It also provides a place to describe and document the successes and learning experiences of those projects.
 
