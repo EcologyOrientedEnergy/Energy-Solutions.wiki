@@ -7,6 +7,6 @@ It is a great solution for many situations, but there are many others available 
 
 The aim of this wiki is to become a place where the 
 ![](https://raw.githubusercontent.com/VitorHugoAguiar/ProBot/master/IMG_4484.png)
-
+![](https://cloud.githubusercontent.com/assets/18497541/16312557/2c522c9e-396d-11e6-9a60-49b06b1c7d2e.jpg)
 We'd like to take a different approach to the issues of energy generation. Using an open source wiki platform allows individuals and communities to tackle problems with creating their own solutions by reaching out to a wider audience. It also provides a place to describe and document the successes and learning experiences of those projects.
 
