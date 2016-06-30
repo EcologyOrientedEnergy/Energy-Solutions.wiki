@@ -1,4 +1,4 @@
-![](https://cloud.githubusercontent.com/assets/18497541/16490879/5ae5a2f0-3ed3-11e6-810a-05ecc1164f11.jpg)
+![](https://cloud.githubusercontent.com/assets/18497541/16490948/adea4280-3ed3-11e6-9840-b68bf3547929.jpg)
 
 **Ecology Oriented Energy**
 
