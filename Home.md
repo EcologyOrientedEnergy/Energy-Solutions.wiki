@@ -1,4 +1,6 @@
-Ecology Oriented Energy
+![](https://cloud.githubusercontent.com/assets/18497541/16490879/5ae5a2f0-3ed3-11e6-810a-05ecc1164f11.jpg)
+
+**Ecology Oriented Energy**
 
 Energy is something many people living in the developed countries take for granted. Simply by flicking a switch we enable an action to place. Without that switch there is so much we cannot do.
 With increasing demand being forecast for the coming decades for both the developing and developed economies, we need to become more creative in the make and access energy.
