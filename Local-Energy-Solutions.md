@@ -1,7 +1,5 @@
 ![](https://cloud.githubusercontent.com/assets/18497541/16490948/adea4280-3ed3-11e6-9840-b68bf3547929.jpg)
 
-**Ecology Oriented Energy**
-
 Energy is taken for granted by many people in developed countries. By simply flicking a switch, actions are enabled, but without that switch, increased effort is needed for that work to take place.
 With a burgeoning demand being forecast for both developed and developing economies, making, storing and accessing energy needs to become more creative.
 The price of solar panels has plummeted over recent years as availability has risen, coupled with a small but steady rise in efficiency. This has made it the 'go to' resource for alternative energy generation. They are a great answer for many situations, but others are available, with even more in development.  
