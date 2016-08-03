@@ -11,3 +11,5 @@ It's large coastline contains the possibilities of wave energy generation. It's 
 
 The latter is something we've been thinking about and have begun drawing, making prototypes and working out how potential energy through gravity can be used.
 
+![image9](https://cloud.githubusercontent.com/assets/18497541/17366973/e3e1cfa8-5985-11e6-9b88-40f74c5f427a.jpg)
+
