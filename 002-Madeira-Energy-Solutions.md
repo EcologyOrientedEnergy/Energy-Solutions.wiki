@@ -13,3 +13,4 @@ The latter is something we've been thinking about and have begun drawing, making
 
 ![image9](https://cloud.githubusercontent.com/assets/18497541/17366973/e3e1cfa8-5985-11e6-9b88-40f74c5f427a.jpg)
 
+As we consider more ideas, we'll post them and look at their potential for development and add more pages to the wiki.
